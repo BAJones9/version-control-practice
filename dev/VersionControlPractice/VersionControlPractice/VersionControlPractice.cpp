@@ -6,7 +6,7 @@ int main()
     Crypt crypt; // create the obj
 
     std::cout << "1. Enter the Crypt\n2. Flee\n";
-    std::cin.get();
+    std::cin.get(); //another pause
 
     crypt.DisplayMessage(); // display the message
 
