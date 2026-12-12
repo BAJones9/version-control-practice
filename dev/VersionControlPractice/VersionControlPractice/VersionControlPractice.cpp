@@ -7,7 +7,6 @@ int main()
 
     std::cout << "1. Enter the Crypt\n2. Flee\n";
     std::cin.get();
-    //what's going on?
 
     crypt.DisplayMessage(); // display the message
 
